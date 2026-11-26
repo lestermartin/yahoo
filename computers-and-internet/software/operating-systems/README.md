@@ -2,10 +2,12 @@
 
 [**_<font style="color: red;">YAHOO!</font>_**](../../../README.md) | [Computers & Internet](../../README.md) | [Software](../README.md) | Operating Systems
 
-* Unix
+* MacOS
+    * [CLI tips & tricks](https://medium.com/@TusharKanjariya/i-ignored-these-mac-terminal-commands-for-years-6b18665d468d) 🔗
 * Linux
     * [File permissions explained](https://www.redhat.com/en/blog/linux-file-permissions-explained) 🔗
     * [Finding text in files w/grep](https://www.redhat.com/en/blog/find-text-files-using-grep) 🔗
+* Unix
 * Windoze
     * PowerShell
         * [Managing services](https://learn.microsoft.com/en-us/powershell/scripting/samples/managing-services?view=powershell-7.6) 🔗
